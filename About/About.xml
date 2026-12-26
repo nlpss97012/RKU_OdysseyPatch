@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Ratkin Underground+ Odyssey Gravship Patch</name>
+  <author>神奇小蔡豹</author>
+  <packageId>custom.rku.odysseypatch</packageId>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>Ludeon.RimWorld.Odyssey</li>
+		<li>Solaris.RatkinRaceMod</li>
+	</loadAfter>
+	<description>修復逆重飛船進入 Ratkin Underground+ 任務地圖時無法自動結算、最終戰波次可能誤刷在地面主基地，以及 RimWorld 1.7 並行渲染下 NewRatkin 基因縮放快取導致的執行緒衝突問題。</description>
+</ModMetaData>
